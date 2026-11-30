@@ -1,0 +1,3 @@
+- insert:
+    - id: local-terminal-clipboard
+      name: '@local/dsh-terminal-clipboard'

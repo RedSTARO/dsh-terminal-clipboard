@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Terminal clipboard shortcuts",
+    "description": "In the Windows sidebar terminal, select text and press Ctrl+C to copy, or press Ctrl+C without a selection to interrupt a command. Focus the terminal and press Ctrl+V to paste. Other inputs are unaffected. Disable this bundle to restore the original behavior."
+  }
+}
