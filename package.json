@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Windows copy and paste shortcuts for the DeepSeek Harness sidebar terminal.",
-  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0-0" },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.4.0-0" },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
